@@ -4,13 +4,13 @@ Welcome to the Frappe Video wiki! This is a tutorial on various functions used f
 
 Speak will generate a voice using text-to-voice functionality of your OS.
 
-`await f.speal("Hello World")
+`await f.speak("Hello World")`
 
 ## Desk
 
 This is example
 
-`await f.goto_desk()
+`await f.goto_desk()`
 
 ### Go to Desk
 
