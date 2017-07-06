@@ -1,10 +1,10 @@
 Welcome to the Frappe Video wiki! This is a tutorial on various functions used for creating script videos of ERPNext.
 
-##Speak
+## Speak
 
 ### Speak
 
-##Desk
+## Desk
 
 ### Go to Desk
 
@@ -14,15 +14,15 @@ Welcome to the Frappe Video wiki! This is a tutorial on various functions used f
 
 ### Click Link
 
-##Form
+## Form
 
-##Index
+## Index
 
 ### Click Primary Button
 
 ### Fill Field
 
-##Modal
+## Modal
 
 ### Open Child table
 
