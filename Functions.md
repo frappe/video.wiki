@@ -2,9 +2,15 @@ Welcome to the Frappe Video wiki! This is a tutorial on various functions used f
 
 ## Speak
 
-### Speak
+Speak will generate a voice using text-to-voice functionality of your OS.
+
+`await f.speal("Hello World")
 
 ## Desk
+
+This is example
+
+`await f.goto_desk()
 
 ### Go to Desk
 
