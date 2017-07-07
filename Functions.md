@@ -8,11 +8,11 @@ Speak will generate a voice using text-to-voice functionality of your OS.
 
 ## Desk
 
-This is example
-
-`await f.goto_desk()`
+Following are the list of functions which will be 
 
 ### Go to Desk
+
+`await f.goto_desk()`
 
 ### Click Icon
 
@@ -55,9 +55,3 @@ This is example
 ### click_help_button
 
 ### click_dropdown_item
-
-
-
-
-
-
