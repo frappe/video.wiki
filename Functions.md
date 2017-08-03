@@ -12,7 +12,7 @@ import f from '../lib';
 fixture("Test Video")
     .page ("http://example.erpnext.com/login");
 
-test('Buying Cycle in ERPNext', async t => {
+test('Template for test video on Frappe', async t => {
 	
 	await f.login('users@example.com', 'your-password')
 	await f.setTestSpeed(0.75).wait(500)
