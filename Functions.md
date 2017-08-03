@@ -39,23 +39,53 @@ Clicking on the home (E) Icon will navigate you to Desk.
 
 `await f.goto_desk()`
 
-#### Click Icon
+#### Desk Icon
 
-If you are on the mains desk and wants to click on the desk icon, then use this function.
+If you are on the Desk (with icons) and wants to click on the specific desk icon, you can use this function.
 
 `await f.click_icon("Accounts")`
 
-### click_notification
+### Desk Notification
 
-### click_user_button
+The top bar of Desk has an icon for Notifications (on the right). Use this function to click on the notification icon.
 
-### click_help_button
+`await f.click_notification()`
+
+### Desk - User Details Section
+
+The top bar of Desk has the option to access your Profile and other particular about your Frappe instance. To click on User button, use:
+
+`await f.click_user_button()`
+
+### Desk - Help Section
+
+The top bar of Desk has the option to access help content. To click on this option, use:
+
+`await f.click_help_button()`
 
 ### Search
 
+To make a search from the search bar, use:
+
+`await f.search("write text","Exact Value")`
+
+For example, if I want to open New Sales Order from search, then values will be as follows.
+
+await f.search("new sales or","New Sales Order")
+
+Based on this, the system will just type the text "new sales or". Based on the typed text, it will select value "New Sales Order" from auto-suggest. With theses steps, new Sales Order will open.
+
 ### Click List Item
 
-If you are on the list view, and wish to click on the 
+If you are on the list view (like Quotation Item), and wish to open specific record, then use this function.
+
+`await f.click_list_item("Document Title")`
+
+If a document title is generated based on Customer Name, then enter exact Customer Name in place of Document Title.
+
+`await f.click_list_item("Apple Co.")` or 
+
+`await f.click_list_item("John Doe")(for opening specific Employee from list)` 
 
 ### Click Link
 
