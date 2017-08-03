@@ -83,17 +83,46 @@ If you are on the list view (like Quotation Item), and wish to open specific rec
 
 If a document title is generated based on Customer Name, then enter exact Customer Name in place of Document Title.
 
-`await f.click_list_item("Apple Co.")` or 
+`await f.click_list_item("Apple Co.")` 
 
-`await f.click_list_item("John Doe")(for opening specific Employee from list)` 
+If you are on the Employee list, then for opening specific Employee, use:
 
-#### Click Link
+`await f.click_list_item("John Doe")()` 
+
+#### Click Module Item
+
+If you are on the module page, and want to click on the specific link, use:
+
+`await f.click_module_item("module item name")`
+
+For example, if I am on the Buying module's page, and want to open Purchase Order List.
+
+`await f.click_module_item("Purchase Order")`
 
 #### Click Element
 
-#### click_dropdown_item
+Use this function to click on any generic element.
+
+`await f.click_element('a', 'Show tax break-up')`
+
+The first parameter will be the HTML element (like a, button, div etc.)
+
+The second parameter will be the text in the element.
+
+#### click Dropdown Item
+
+Use this function to select an option from alreary open dropdown menu.
+
+`await f.click_dropdown_item("Invoice")`
+
+Example, if you want to make a Sales Invoice from Sales Order, then use:
+
+`await f.click_toolbar_button("Make")` and then
+`await f.click_dropdown_item("Invoice")`
 
 #### Click Primary Button
+
+
 
 #### Scroll
 
