@@ -1,10 +1,35 @@
 Welcome to the Frappe Video wiki! This is a tutorial on various functions used for creating script videos of ERPNext.
 
+## Template
+
+Following is the standard template to be added for each video. This section contains many functions needs to run the Testcafe script.
+
+```
+import { Selector } from 'testcafe';
+import f from '../lib';
+
+
+fixture("Buying Cycle")
+    .page ("http://gadgets.erpnext.com/login");
+
+test('Buying Cycle in ERPNext', async t => {
+	
+	await f.login('umair.sayyed@icloud.com', '1234')
+	await f.setTestSpeed(0.75).wait(500)
+	await f.use_voice("samantha")
+
+//add video functions here.   
+
+})
+```
+
 ## Speak
 
 Speak will generate a voice using text-to-voice functionality of your OS.
 
 `await f.speak("Hello World")`
+
+Ensure that you have defined the voice correctly in the `use_voice` function in the template.
 
 ## Desk
 
