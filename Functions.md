@@ -9,12 +9,12 @@ import { Selector } from 'testcafe';
 import f from '../lib';
 
 
-fixture("Buying Cycle")
-    .page ("http://gadgets.erpnext.com/login");
+fixture("Test Video")
+    .page ("http://example.erpnext.com/login");
 
 test('Buying Cycle in ERPNext', async t => {
 	
-	await f.login('umair.sayyed@icloud.com', '1234')
+	await f.login('users@example.com', 'your-password')
 	await f.setTestSpeed(0.75).wait(500)
 	await f.use_voice("samantha")
 
