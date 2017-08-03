@@ -2,7 +2,7 @@
 
 Welcome to the Frappe Video. This is a tutorial on various functions used for creating script videos. Using this functions, you can create a video for any application based on Frappe Framework.
 
-### Template
+#### Template
 
 Following is the standard template to be added for each video. This section contains many functions needs to run the Testcafe script.
 
@@ -25,7 +25,7 @@ test('Template for test video on Frappe', async t => {
 })
 ```
 
-### Speak
+#### Speak
 
 Speak will generate a voice using text-to-voice functionality of your OS.
 
@@ -33,13 +33,13 @@ Speak will generate a voice using text-to-voice functionality of your OS.
 
 Ensure that you have defined the voice correctly in the `use_voice` function in the template section.
 
-## Desk
+#### Go to Desk
 
 To click on the home (E) Icon, use:
 
 `await f.goto_desk()`
 
-### Click Icon
+#### Click Icon
 
 ### Click List Item
 
