@@ -35,43 +35,15 @@ Ensure that you have defined the voice correctly in the `use_voice` function in 
 
 #### Go to Desk
 
-To click on the home (E) Icon, use:
+Clicking on the home (E) Icon will navigate you to Desk.
 
 `await f.goto_desk()`
 
 #### Click Icon
 
-### Click List Item
+If you are on the mains desk and wants to click on the desk icon, then use this function.
 
-### Click Link
-
-## Form
-
-## Index
-
-### Click Primary Button
-
-### Fill Field
-
-## Modal
-
-### Open Child table
-
-### Add Row Above
-
-### Add Row Below
-
-### Close Modal
-
-### Mouse Hover
-
-### Scroll to Section
-
-### Scroll to Element
-
-### Print Icon
-
-### Click Element
+`await f.click_icon("Accounts")`
 
 ### click_notification
 
@@ -79,4 +51,58 @@ To click on the home (E) Icon, use:
 
 ### click_help_button
 
+### Search
+
+### Click List Item
+
+If you are on the list view, and wish to click on the 
+
+### Click Link
+
+### Click Element
+
 ### click_dropdown_item
+
+### Click Primary Button
+
+### Scroll
+
+### Scroll to Element
+
+###Upload File
+
+## Form (controlled)
+
+### Fill Field
+
+### Get Field
+
+### Check
+
+### Uncheck
+
+### Index
+
+### Click Primary Icon
+
+### Click Form Button
+
+### Click Toolbar Button
+
+### Set Sidebar Image
+
+## Form Child Table
+
+### Open Row
+
+### Add Row
+
+### Insert Above
+
+### Insert Below
+
+### Close Row
+
+### Scroll to Section
+
+### Scroll to Element
