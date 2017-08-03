@@ -45,25 +45,25 @@ If you are on the Desk (with icons) and wants to click on the specific desk icon
 
 `await f.click_icon("Accounts")`
 
-### Desk Notification
+#### Desk Notification
 
 The top bar of Desk has an icon for Notifications (on the right). Use this function to click on the notification icon.
 
 `await f.click_notification()`
 
-### Desk - User Details Section
+#### Desk - User Details Section
 
 The top bar of Desk has the option to access your Profile and other particular about your Frappe instance. To click on User button, use:
 
 `await f.click_user_button()`
 
-### Desk - Help Section
+#### Desk - Help Section
 
 The top bar of Desk has the option to access help content. To click on this option, use:
 
 `await f.click_help_button()`
 
-### Search
+#### Search
 
 To make a search from the search bar, use:
 
@@ -75,7 +75,7 @@ await f.search("new sales or","New Sales Order")
 
 Based on this, the system will just type the text "new sales or". Based on the typed text, it will select value "New Sales Order" from auto-suggest. With theses steps, new Sales Order will open.
 
-### Click List Item
+#### Click List Item
 
 If you are on the list view (like Quotation Item), and wish to open specific record, then use this function.
 
@@ -87,52 +87,52 @@ If a document title is generated based on Customer Name, then enter exact Custom
 
 `await f.click_list_item("John Doe")(for opening specific Employee from list)` 
 
-### Click Link
+#### Click Link
 
-### Click Element
+#### Click Element
 
-### click_dropdown_item
+#### click_dropdown_item
 
-### Click Primary Button
+#### Click Primary Button
 
-### Scroll
+#### Scroll
 
-### Scroll to Element
+#### Scroll to Element
 
-###Upload File
+#### Upload File
 
-## Form (controlled)
+### Form (controlled)
 
-### Fill Field
+#### Fill Field
 
-### Get Field
+#### Get Field
 
-### Check
+#### Check
 
-### Uncheck
+#### Uncheck
 
-### Index
+#### Index
 
-### Click Primary Icon
+#### Click Primary Icon
 
-### Click Form Button
+#### Click Form Button
 
-### Click Toolbar Button
+#### Click Toolbar Button
 
-### Set Sidebar Image
+#### Set Sidebar Image
 
-## Form Child Table
+### Form Child Table
 
-### Open Row
+#### Open Row
 
-### Add Row
+#### Add Row
 
-### Insert Above
+#### Insert Above
 
-### Insert Below
+#### Insert Below
 
-### Close Row
+#### Close Row
 
-### Scroll to Section
+#### Scroll to Section
 
-### Scroll to Element
+#### Scroll to Element
