@@ -109,7 +109,7 @@ The first parameter will be the HTML element (like a, button, div etc.)
 
 The second parameter will be the text in the element.
 
-#### click Dropdown Item
+#### Click Dropdown Item
 
 Use this function to select an option from alreary open dropdown menu.
 
@@ -122,33 +122,27 @@ Example, if you want to make a Sales Invoice from Sales Order, then use:
 
 #### Click Primary Button
 
-
-
 #### Scroll
 
 #### Scroll to Element
 
 #### Upload File
 
+`await f.upload_file('./images/Hermione Granger.png')`
+
 ### Form (controlled)
 
 #### Fill Field
 
-#### Get Field
-
-#### Check
-
-#### Uncheck
-
-#### Index
-
 #### Click Primary Icon
 
-#### Click Form Button
+#### Click Form Menu
 
 #### Click Toolbar Button
 
 #### Set Sidebar Image
+
+`await f.set_sidebar_image('./images/Hermione Granger.png')`
 
 ### Form Child Table
 
