@@ -122,27 +122,57 @@ Example, if you want to make a Sales Invoice from Sales Order, then use:
 
 #### Click Primary Button
 
+In a document, buttons like Save, Submit, Amend, Yes (to confirm submit and cancellation) has HTML class of Primary Button. A primary button has a blue colour. To click a primary button, you can use following function.
+
+`await f.click_primary_button("Save")`
+
 #### Scroll
+
+To scroll in a current document, use following function. Value for scroll (100 below) will be entered in pixels.
+
+`await f.scroll(100)` 
 
 #### Scroll to Element
 
+If you wish to scroll to any specific section (like tax breakup section in the invoice), on any other type of page, like module's page or report, you can use this function.
+
+`await f.scroll_to-_element("'.tax-break-up")`
+
+`await f.scroll_to_element('.section-head:contains("Goods and Services Tax (GST India)")')`
+
 #### Upload File
 
+Many documents like Item, Employee, Contact has an image folder. If you want to upload an image in that image, holder, you can use the following function.
+
 `await f.upload_file('./images/Hermione Granger.png')`
+
+Ensure that you have added an image with exact same name in the images folder.
 
 ### Form (controlled)
 
 #### Fill Field
 
-#### Click Primary Icon
+To add value in any type of field, you can use this function. Let's check an example based on field types.
+
+To select a value in the link field, function will be
+
+`await f.fill_field("field_name", "exact value to be selected","value system will type")`
+
+To enter value in the data or date field, just write
+
+`await f.fill_field("field_name", "your value")`
+
+To click on a checkbox field, you just need to provide a field name.
+
+`await f.fill_field("field_name")`
 
 #### Click Form Menu
 
+In the list view and form has a Menu button with options as Email, Print, Duplicate, Rename etc. To click on the menu button, use following function.
+
+`await f.click_form_menu()`
+
 #### Click Toolbar Button
-
-#### Set Sidebar Image
-
-`await f.set_sidebar_image('./images/Hermione Granger.png')`
 
 ### Form Child Table
 
