@@ -20,7 +20,11 @@ test('Template for test video on Frappe', async t => {
 	await f.setTestSpeed(0.75).wait(500)
 	await f.use_voice("samantha")
 
-//add video functions here.   
+//add video functions here, example.
+
+await f.speak(`Hello World`)
+await f.click_icon("Accounts")
+await f.click_module_item("Sales Invoice")
 
 })
 ```
