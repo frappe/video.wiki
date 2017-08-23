@@ -33,7 +33,7 @@ await f.click_module_item("Sales Invoice")
 
 Speak will generate a voice using text-to-voice functionality of your OS.
 
-`await f.speak(`Hello World`)`
+```await f.speak(`Hello World`)```
 
 Ensure that you have defined the voice correctly in the `use_voice` function in the template section.
 
