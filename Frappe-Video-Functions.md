@@ -178,18 +178,58 @@ In the list view and form has a Menu button with options as Email, Print, Duplic
 
 #### Click Toolbar Button
 
+Once a document is created, it shows couple of options in the Toolbar, like Make, View etc. If you wish to click on one such button, use the following function. Example, if you want to make a Sales Invoice from Sales Order, then use:
+
+`await f.click_toolbar_button("Make")` and then `await f.click_dropdown_item("Invoice")`
+
 ### Form Child Table
 
 #### Open Row
 
+ERPNext has many documents with a child table in it. For example item table in the transactions like Quotation, Sales Order, Purchase Order and invoices. If you want to open specific row of the child table, then this function will be helpful. Say we on the Purchase Order form, which already has one row added in the Purchase Order Item table, then write function as following.
+
+`await f.open_row("items",1)`
+
+Where items is a name of the table and 1 is the no. of a row in the item table which will be clicked.
+
 #### Add Row
+
+If a child table doesn't have any row added in it, then use add_row to add a row in the table.
+
+`await f.add_row("items")`
 
 #### Insert Above
 
+If a window from the child table is already open, and if you want to add a new row on top of it, here is how to achieve it.
+
+`await f.insert_above("items")`
+
 #### Insert Below
+
+To add a new row below the row open in a modal view, use:
+
+`await f.insert_below("items")`
 
 #### Close Row
 
+If a table's row is open in a form of a modal, to close it, use:
+
+`await f.close_row("items")`
+
 #### Scroll to Section
 
+A document is divided among many sections to increase its readability. If you wish to scroll to a specific section of the form, use:
+
+`await f.scroll_to_section("Currency and Price List)"`
+
+Where Currency and Price List is a name of the section.
+
 #### Scroll to Element
+
+Just like a document, other types of forms like module's home and pages also sections. If you wish to scroll to specific sections of these forms, other than the section break, you can use the following function.
+
+`await f.scroll_to_element("html_element("Element Heading")")`
+
+For example, following is a function to scroll to GST section in the Account module's home page.
+
+await f.scroll_to_element('.section-head:contains("Goods and Services Tax (GST India)")')
