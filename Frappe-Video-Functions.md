@@ -1,10 +1,10 @@
 ## Frappe Video Functions
 
-Welcome to the Frappe Video. This is a tutorial on various functions used for creating script videos. Using this functions, you can create a video for any application based on Frappe Framework.
+Welcome to the Frappe Video. This is the API list used for creating scripted videos. Using these functions, you can create a video for any application based on Frappe Framework.
 
 #### Template
 
-Following is the standard template to be added for each video. This section contains many functions needs to run the Testcafe script.
+You can use the following starter template to get started. This template will launch the url `http://example.erpnext.com` and login using the username and password. After that, it sets the speak voice to 'Samantha' (Only in macOS) and runs a few functions.
 
 ```
 import { Selector } from 'testcafe';
