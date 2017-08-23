@@ -81,7 +81,7 @@ Based on this, the system will just type the text "new sales or". Based on the t
 
 #### Click List Item
 
-If you are on the list view (like Quotation Item), and wish to open specific record, then use this function.
+If you are on the list view (like Quotation Item) and wish to open specific record, then use this function.
 
 `await f.click_list_item("Document Title")`
 
@@ -95,7 +95,7 @@ If you are on the Employee list, then for opening specific Employee, use:
 
 #### Click Module Item
 
-If you are on the module page, and want to click on the specific link, use:
+If you are on the module page and want to click on the specific link, use:
 
 `await f.click_module_item("module item name")`
 
@@ -113,36 +113,17 @@ The first parameter will be the HTML element (like a, button, div etc.)
 
 The second parameter will be the text in the element.
 
-#### Click Dropdown Item
-
-Use this function to select an option from alreary open dropdown menu.
-
-`await f.click_dropdown_item("Invoice")`
-
-Example, if you want to make a Sales Invoice from Sales Order, then use:
-
-`await f.click_toolbar_button("Make")` and then
-`await f.click_dropdown_item("Invoice")`
-
 #### Click Primary Button
 
-In a document, buttons like Save, Submit, Amend, Yes (to confirm submit and cancellation) has HTML class of Primary Button. A primary button has a blue colour. To click a primary button, you can use following function.
+In a document, buttons like Save, Submit, Amend, Yes (to confirm submit and cancellation) has HTML class of Primary Button. A primary button has a blue color. To click a primary button, you can use the following function.
 
 `await f.click_primary_button("Save")`
 
 #### Scroll
 
-To scroll in a current document, use following function. Value for scroll (100 below) will be entered in pixels.
+To scroll in a current document, use the following function. Value for scroll (100 below) will be entered in pixels.
 
 `await f.scroll(100)` 
-
-#### Scroll to Element
-
-If you wish to scroll to any specific section (like tax breakup section in the invoice), on any other type of page, like module's page or report, you can use this function.
-
-`await f.scroll_to-_element("'.tax-break-up")`
-
-`await f.scroll_to_element('.section-head:contains("Goods and Services Tax (GST India)")')`
 
 #### Upload File
 
@@ -150,9 +131,9 @@ Many documents like Item, Employee, Contact has an image folder. If you want to 
 
 `await f.upload_file('./images/Hermione Granger.png')`
 
-Ensure that you have added an image with exact same name in the images folder.
+Ensure that you have added an image with the exact same name in the images folder.
 
-### Form (controlled)
+### Form
 
 #### Fill Field
 
@@ -181,6 +162,17 @@ In the list view and form has a Menu button with options as Email, Print, Duplic
 Once a document is created, it shows couple of options in the Toolbar, like Make, View etc. If you wish to click on one such button, use the following function. Example, if you want to make a Sales Invoice from Sales Order, then use:
 
 `await f.click_toolbar_button("Make")` and then `await f.click_dropdown_item("Invoice")`
+
+#### Click Dropdown Item
+
+Use this function to select an option from an already open drop-down menu.
+
+`await f.click_dropdown_item("Invoice")`
+
+Example, if you want to make a Sales Invoice from Sales Order, then use:
+
+`await f.click_toolbar_button("Make")` and then
+`await f.click_dropdown_item("Invoice")`
 
 ### Form Child Table
 
@@ -233,3 +225,7 @@ Just like a document, other types of forms like module's home and pages also sec
 For example, following is a function to scroll to GST section in the Account module's home page.
 
 await f.scroll_to_element('.section-head:contains("Goods and Services Tax (GST India)")')
+
+Following is one more example of how to scroll to tax section in a document, which is actually not a section break, but an HTML element.
+
+`await f.scroll_to_element("'.tax-break-up")`
