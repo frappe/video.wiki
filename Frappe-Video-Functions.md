@@ -1,4 +1,4 @@
-## Functions
+## Frappe Video Functions
 
 Welcome to the Frappe Video. This is a tutorial on various functions used for creating script videos. Using this functions, you can create a video for any application based on Frappe Framework.
 
