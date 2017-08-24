@@ -137,7 +137,8 @@ Ensure that you have added an image with the exact same name in the images folde
 
 You can add slides in between the help videos to provide brief on the subject, or when switching the context. Following is the example of the slides covering all the options (title, subtitle, bullet point and HTML) was can be used in the Slide function.
 
-`await f.add_slide({
+```
+await f.add_slide({
 	title: 'ERPNext Tutorial',
 	subtitle: 'Bill of Materials',
 	bullet_points: [
@@ -146,7 +147,8 @@ You can add slides in between the help videos to provide brief on the subject, o
 		'How to make an Order'
 	],
 	add_html: `<p>This is test. Lorem ipsum dolor</p>`
-});`
+});
+```
 
 The slide doesn't have an end time. After slide, you can also add other functions like speak and pause. To end the slide, use the following function.
 
