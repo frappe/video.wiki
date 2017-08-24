@@ -133,6 +133,25 @@ Many documents like Item, Employee, Contact has an image folder. If you want to 
 
 Ensure that you have added an image with the exact same name in the images folder.
 
+#### Add/Remove Slide
+
+You can add slides in between the help videos to provide brief on the subject, or when switching the context. Following is the example of the slides covering all the options (title, subtitle, bullet point and HTML) was can be used in the Slide function.
+
+`await f.add_slide({
+	title: 'ERPNext Tutorial',
+	subtitle: 'Bill of Materials',
+	bullet_points: [
+		'Introduction',
+		'How to navigate',
+		'How to make an Order'
+	],
+	add_html: `<p>This is test. Lorem ipsum dolor</p>`
+});`
+
+The slide doesn't have an end time. After slide, you can also add other functions like speak and pause. To end the slide, use the following function.
+
+`await f.remove_slide()`
+
 ### Form
 
 #### Fill Field
@@ -232,29 +251,30 @@ Following is one more example of how to scroll to tax section in a document, whi
 
 #### Click Tree Node and click option
 
-`await f.click_tree_node('Accounts')`
+To navigate in a master rendered in a tree structure, you can use following functions.
+
+To click on the specific group or child node of the tree, write function a
+
+`await f.click_tree_node('Sources of Funds (Liabilities) - ABBR')`
+
+Where "Sources of Funds (Liabilities) - ABBR" is a name of the account.
+
+Each node has various options like View, Edit, Add Child etc. To click on one of these options, use following function.
+
 `await f.click_tree_node_option('Edit')`
 
-#### Add/Remove Slide
 
-`await f.add_slide({
-	title: 'ERPNext Tutorial',
-	subtitle: 'Bill of Materials',
-	bullet_points: [
-		'Introduction',
-		'How to navigate',
-		'How to make an Order'
-	],
-	add_html: `<p>This is test. Lorem ipsum dolor</p>`
-});`
-
-`await f.remove_slide()`
 
 #### Scroll to field
 
-`await f.scroll_to_field(fieldname)`
+If you are on a document and wish to scroll to a specific field, use:
+
+`await f.scroll_to_field("fieldname")`
+
+To scroll to a specific field, you can enter both Field Name or Field Label.
 
 #### Click Form Button
 
-`await f.click_form_button('Button Label')`
+Some document types has buttons within a form. You can check Production Planning Tool for the reference. To click on a button within a form, use:
 
+`await f.click_form_button('Button Label')`
