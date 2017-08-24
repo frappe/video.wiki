@@ -229,3 +229,32 @@ await f.scroll_to_element('.section-head:contains("Goods and Services Tax (GST I
 Following is one more example of how to scroll to tax section in a document, which is actually not a section break, but an HTML element.
 
 `await f.scroll_to_element("'.tax-break-up")`
+
+#### Click Tree Node and click option
+
+`await f.click_tree_node('Accounts')`
+`await f.click_tree_node_option('Edit')`
+
+#### Add/Remove Slide
+
+`await f.add_slide({
+	title: 'ERPNext Tutorial',
+	subtitle: 'Bill of Materials',
+	bullet_points: [
+		'Introduction',
+		'How to navigate',
+		'How to make an Order'
+	],
+	add_html: `<p>This is test. Lorem ipsum dolor</p>`
+});`
+
+`await f.remove_slide()`
+
+#### Scroll to field
+
+`await f.scroll_to_field(fieldname)`
+
+#### Click Form Button
+
+`await f.click_form_button('Button Label')`
+
